@@ -1,15 +1,21 @@
 [
   {
+    "full_name": "ComposioHQ/botstack",
+    "stargazers_count": 268,
+    "open_issues_count": 4,
+    "forks_count": 48
+  },
+  {
     "full_name": "pingdotgg/t3code",
-    "stargazers_count": 108086,
-    "open_issues_count": 5566,
-    "forks_count": 17977
+    "stargazers_count": 111386,
+    "open_issues_count": 2754,
+    "forks_count": 18408
   },
   {
     "full_name": "mattpocock/skills",
-    "stargazers_count": 354920,
-    "open_issues_count": 233,
-    "forks_count": 30048
+    "stargazers_count": 357136,
+    "open_issues_count": 237,
+    "forks_count": 30238
   },
   {
     "full_name": "wobsoriano/is-jeven",
@@ -19,21 +25,21 @@
   },
   {
     "full_name": "OrchestratorInc/agent-orchestrator",
-    "stargazers_count": 16089,
-    "open_issues_count": 2494,
-    "forks_count": 2186
+    "stargazers_count": 16185,
+    "open_issues_count": 2621,
+    "forks_count": 2201
   },
   {
     "full_name": "ComposioHQ/composio",
-    "stargazers_count": 31712,
+    "stargazers_count": 31742,
     "open_issues_count": 165,
-    "forks_count": 5057
+    "forks_count": 5060
   },
   {
     "full_name": "getkimchi/kimchi",
-    "stargazers_count": 2301,
-    "open_issues_count": 69,
-    "forks_count": 165
+    "stargazers_count": 2308,
+    "open_issues_count": 73,
+    "forks_count": 167
   },
   {
     "full_name": "ehxor/tent-floor",
@@ -43,27 +49,27 @@
   },
   {
     "full_name": "MemPalace/mempalace",
-    "stargazers_count": 61074,
-    "open_issues_count": 741,
-    "forks_count": 7699
+    "stargazers_count": 61135,
+    "open_issues_count": 524,
+    "forks_count": 7709
   },
   {
     "full_name": "pinchbench/skill",
-    "stargazers_count": 1400,
+    "stargazers_count": 1399,
     "open_issues_count": 26,
-    "forks_count": 159
+    "forks_count": 160
   },
   {
     "full_name": "php/php-src",
-    "stargazers_count": 42037,
-    "open_issues_count": 2519,
-    "forks_count": 8571
+    "stargazers_count": 42058,
+    "open_issues_count": 2562,
+    "forks_count": 8580
   },
   {
     "full_name": "openclaw/openclaw",
-    "stargazers_count": 396597,
-    "open_issues_count": 9926,
-    "forks_count": 83260
+    "stargazers_count": 396769,
+    "open_issues_count": 10095,
+    "forks_count": 83294
   },
   {
     "full_name": "Kilo-Org/agentic-path",
@@ -73,15 +79,15 @@
   },
   {
     "full_name": "gastownhall/beads",
-    "stargazers_count": 29770,
-    "open_issues_count": 1927,
-    "forks_count": 2006
+    "stargazers_count": 29846,
+    "open_issues_count": 1954,
+    "forks_count": 2011
   },
   {
     "full_name": "mantoni/beads-ui",
-    "stargazers_count": 787,
-    "open_issues_count": 53,
-    "forks_count": 116
+    "stargazers_count": 786,
+    "open_issues_count": 56,
+    "forks_count": 117
   },
   {
     "full_name": "olearycrew/strandcraft",
@@ -91,27 +97,27 @@
   },
   {
     "full_name": "platformio/platformio-core",
-    "stargazers_count": 9716,
-    "open_issues_count": 311,
-    "forks_count": 931
+    "stargazers_count": 9728,
+    "open_issues_count": 313,
+    "forks_count": 933
   },
   {
     "full_name": "crosspoint-reader/crosspoint-reader",
-    "stargazers_count": 9349,
-    "open_issues_count": 728,
-    "forks_count": 2688
+    "stargazers_count": 9397,
+    "open_issues_count": 733,
+    "forks_count": 2720
   },
   {
     "full_name": "agentsmd/agents.md",
-    "stargazers_count": 26161,
-    "open_issues_count": 183,
-    "forks_count": 2046
+    "stargazers_count": 26208,
+    "open_issues_count": 188,
+    "forks_count": 2051
   },
   {
     "full_name": "Mordoria/unnamed_game_1_v2",
     "stargazers_count": 1081,
     "open_issues_count": 1,
-    "forks_count": 91
+    "forks_count": 90
   },
   {
     "full_name": "dannymcc/Granola-to-Obsidian",
@@ -123,31 +129,31 @@
     "full_name": "satnaing/terminal-portfolio",
     "stargazers_count": 830,
     "open_issues_count": 1,
-    "forks_count": 160
+    "forks_count": 159
   },
   {
     "full_name": "refined-github/refined-github",
-    "stargazers_count": 32674,
-    "open_issues_count": 64,
-    "forks_count": 1970
+    "stargazers_count": 32678,
+    "open_issues_count": 41,
+    "forks_count": 1972
   },
   {
     "full_name": "joelacus/RedditEnhancer",
-    "stargazers_count": 255,
+    "stargazers_count": 256,
     "open_issues_count": 38,
     "forks_count": 11
   },
   {
     "full_name": "openemr/openemr",
-    "stargazers_count": 5712,
-    "open_issues_count": 1404,
-    "forks_count": 3184
+    "stargazers_count": 5723,
+    "open_issues_count": 1397,
+    "forks_count": 3196
   },
   {
     "full_name": "Kilo-Org/kilocode",
-    "stargazers_count": 28376,
-    "open_issues_count": 1199,
-    "forks_count": 3493
+    "stargazers_count": 28402,
+    "open_issues_count": 1217,
+    "forks_count": 3497
   },
   {
     "full_name": "mattburesh/bluesky-shortcuts",
@@ -157,26 +163,20 @@
   },
   {
     "full_name": "t3dotgg/vsc-material-but-i-wont-sue-you",
-    "stargazers_count": 727,
+    "stargazers_count": 728,
     "open_issues_count": 15,
     "forks_count": 92
   },
   {
     "full_name": "PrefectHQ/fastmcp",
-    "stargazers_count": 29081,
-    "open_issues_count": 172,
-    "forks_count": 2784
+    "stargazers_count": 29115,
+    "open_issues_count": 77,
+    "forks_count": 2816
   },
   {
     "full_name": "PostHog/posthog",
-    "stargazers_count": 41717,
-    "open_issues_count": 2927,
-    "forks_count": 3852
-  },
-  {
-    "full_name": "devrelcollective/awesome-devrel",
-    "stargazers_count": 764,
-    "open_issues_count": 12,
-    "forks_count": 125
+    "stargazers_count": 41763,
+    "open_issues_count": 2896,
+    "forks_count": 3875
   }
 ]
